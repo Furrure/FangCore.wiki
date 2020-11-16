@@ -1,4 +1,4 @@
-# Welcome to the Quickstart guide! This quickstart is for the FangCore portion of Versions 1.0 and 1.1
+# Welcome to the Quickstart guide! This quickstart is for the FangCore base functions portion of Versions 1.0 and 1.1
 ## Creating a simple command-parsing integrated system, or just an operating system for short, can be made simple with FangCore.
 
 ## To start, simply import the fangcore library
