@@ -1,0 +1,1 @@
+# Welcome to the Quickstart guide! This quickstart is for the FangCore portion of Versions 1.0 and 1.1
