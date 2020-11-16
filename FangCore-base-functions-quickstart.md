@@ -24,3 +24,23 @@ def HelloBack():
 
 fang.bind_command("hello", HelloBack)
 ```
+## When we run the script, nothing happens. This is because we have not fed FangCore a command to parse, so it cannot execute our provided command. To execute a command, we can use the `command` method, combined with Python's input method, you've got your first command prompt!
+```py
+import fangcore
+
+fang = fangcore.FangCore()
+
+def HelloBack():
+    print("Hello back!")
+
+fang.bind_command("hello", HelloBack)
+
+fang.command(input("Enter a command: "))
+```
+## Our result will be:
+```
+Enter a command: hello
+Hello back!
+```
+## if the command is not found, FangCore will return the parsed arguments, if the command is recognized, then it will return a False. To simplify, True if the command was not found, and False if it was. In short, this is useful for writing programs that have very large feature sets, but simply take up too much space with parsing and command logic involved.
+
