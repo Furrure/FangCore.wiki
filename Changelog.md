@@ -1,4 +1,3 @@
-### V1.2 Beta - Improved FangCore Terminal tools, to support file transfers. Whitelisted and Blacklisted commands. And to top it off, a built-in HTTP Server tool.
 
 ### V1.1B - NOT A BETA VERSION, simply an extension of V1.1 with various bug fixes, most notably within FangCoreTerminal.
 
