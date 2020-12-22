@@ -1,3 +1,4 @@
+### fangcore.py - The most recent build, it may have multiple bugs, and is not an official release, this will continue to evolve
 
 ### V1.1B - NOT A BETA VERSION, simply an extension of V1.1 with various bug fixes, most notably within FangCoreTerminal.
 
