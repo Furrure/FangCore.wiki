@@ -1,6 +1,6 @@
-### V1.2 - Support for HTTP and HTTPS Servers, providing robust tools for hosting HTTP sites. Also adds the "Filer" tool.
+### V1.2 - Support for HTTP and HTTPS Servers, providing robust tools for hosting HTTP sites. Also adds the "Filer" tool. Also adds Fang Secure Socket, or FSS, which makes use of the Diffie-Hellmen key exchange and AES encryption.
 
-### V1.2B - Support for SFCT (Secure FangCoreTerminal), and any necessary bug fixes. Also adds new FCT commands, such as keyboard input support, and file receiving. Adds simple socket encryption tool.
+### V1.2B - Support for SFCT (Secure FangCoreTerminal), and any necessary bug fixes. Also adds new FCT commands, such as keyboard input support, and file receiving. Also adds a class for creating simple HTTP Servers with simple page setups.
 
 ### V1.3 - Support for the FangNet system, Changes to the base FangCore that will allow redefinitions through the `command()` function.
 
